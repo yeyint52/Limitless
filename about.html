@@ -1,0 +1,620 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="About Limitless - Meet the team behind the creative studio. Ideas have no Boundaries."
+    />
+    <title>LIMITLESS</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;500;700;900&family=Sora:wght@300;400;500;600;700&family=Noto+Sans+Myanmar:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="icon" href="assets/logo.jpg" type="image/jpeg" />
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body class="page-about">
+    <svg
+      class="fx-filters"
+      aria-hidden="true"
+      focusable="false"
+      width="0"
+      height="0"
+    >
+      <defs>
+        <filter
+          id="liquidFilter"
+          x="-20%"
+          y="-20%"
+          width="140%"
+          height="140%"
+          filterUnits="objectBoundingBox"
+        >
+          <feTurbulence
+            id="liquid-turbulence"
+            type="fractalNoise"
+            baseFrequency="0.015 0.02"
+            numOctaves="2"
+            seed="2"
+            result="noise"
+          />
+          <feDisplacementMap
+            id="liquid-displacement"
+            in="SourceGraphic"
+            in2="noise"
+            scale="0"
+            xChannelSelector="R"
+            yChannelSelector="G"
+          />
+        </filter>
+      </defs>
+    </svg>
+    <div class="scroll-progress" aria-hidden="true">
+      <span class="scroll-progress-bar"></span>
+    </div>
+    <div class="cursor-glow" aria-hidden="true"></div>
+
+    <header class="site-header" id="site-header">
+      <a class="brand" href="index.html" aria-label="Limitless home">
+        <img src="assets/logo.jpg" alt="Limitless logo" class="brand-logo" />
+        <span class="brand-name">LIMITLESS</span>
+      </a>
+      <button
+        class="menu-toggle"
+        id="menu-toggle"
+        aria-label="Open menu"
+        aria-expanded="false"
+        aria-controls="main-nav"
+      >
+        <span></span><span></span>
+      </button>
+      <nav class="main-nav" id="main-nav" aria-label="Primary navigation">
+        <div class="nav-spotlight" id="nav-spotlight" aria-hidden="true"></div>
+        <ul class="nav-list">
+          <li class="nav-item">
+            <a
+              class="nav-link"
+              href="index.html"
+              data-page="home"
+              data-en="Home"
+              data-mm="ပင်မ"
+              >Home</a
+            >
+          </li>
+          <li class="nav-item">
+            <a
+              class="nav-link active"
+              href="about.html"
+              data-page="about"
+              data-en="About"
+              data-mm="အကြောင်း"
+              >About</a
+            >
+          </li>
+          <li class="nav-item">
+            <a
+              class="nav-link"
+              href="services.html"
+              data-page="services"
+              data-en="Services"
+              data-mm="ဝန်ဆောင်မှုများ"
+              >Services</a
+            >
+          </li>
+          <li class="nav-item">
+            <a
+              class="nav-link"
+              href="portfolio.html"
+              data-page="portfolio"
+              data-en="Portfolio"
+              data-mm="လုပ်ဆောင်ချက်များ"
+              >Portfolio</a
+            >
+          </li>
+          <li class="nav-item">
+            <a
+              class="nav-link"
+              href="process.html"
+              data-page="process"
+              data-en="Our Process"
+              data-mm="လုပ်ငန်းစဉ်"
+              >Our Process</a
+            >
+          </li>
+          <li class="nav-item">
+            <a
+              class="nav-link"
+              href="contact.html"
+              data-page="contact"
+              data-en="Contact"
+              data-mm="ဆက်သွယ်ရန်"
+              >Contact</a
+            >
+          </li>
+        </ul>
+        <div class="nav-cta-wrap">
+          <a class="btn btn-primary nav-cta magnetic" href="contact.html">
+            <span class="btn-text" data-en="Let's Talk" data-mm="ဆွေးနွေးကြမယ်"
+              >Let's Talk</span
+            >
+            <span class="btn-icon" aria-hidden="true">&#8599;</span>
+          </a>
+        </div>
+      </nav>
+      <div class="header-actions">
+        <button
+          class="lang-toggle"
+          id="lang-toggle"
+          aria-label="Switch language"
+          aria-pressed="false"
+        >
+          <span class="lang-option active" data-lang="en">EN</span>
+          <span class="lang-divider">/</span>
+          <span class="lang-option" data-lang="mm">MM</span>
+        </button>
+      </div>
+    </header>
+
+    <main>
+      <section class="page-hero">
+        <div class="page-hero-bg hero-bg liquid-target" aria-hidden="true">
+          <div class="hero-grid"></div>
+          <div class="hero-glow hero-glow-left" data-parallax="-30"></div>
+          <div class="hero-glow hero-glow-right" data-parallax="25"></div>
+        </div>
+        <div class="container page-hero-inner">
+          <p class="breadcrumb">
+            <a href="index.html" data-en="Home" data-mm="ပင်မ">Home</a>
+            <span>/</span> <span data-en="About" data-mm="အကြောင်း">About</span>
+          </p>
+          <p class="eyebrow">
+            <span class="eyebrow-line"></span
+            ><span
+              class="eyebrow-text"
+              data-en="Our Story"
+              data-mm="ကျွန်ုပ်တို့၏ ဇာတ်လမ်း"
+              >Our Story</span
+            >
+          </p>
+          <h1
+            class="hero-title kinetic-text"
+            data-en="We are Limitless."
+            data-mm="ကျွန်ုပ်တို့သည် Limitless ဖြစ်သည်။"
+          >
+            We are <span class="accent-text">Limitless.</span>
+          </h1>
+          <p
+            class="hero-subtitle"
+            data-en="A creative studio built on bold vision, cinematic craft, and the belief that ideas have no boundaries."
+            data-mm="ရဲရင့်သော ရည်မှန်းချက်၊ ရုပ်ရှင်ဆန်ဆန် လက်ရာနှင့် စိတ်ကူးများတွင် နယ်နိမိတ်မရှိဟူသော ယုံကြည်ချက်အပေါ် တည်ဆောက်ထားသည့် ဖန်တီးမှု စတူဒီယို။"
+          >
+            A creative studio built on bold vision, cinematic craft, and the
+            belief that ideas have no boundaries.
+          </p>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="container about-story-grid">
+          <div class="section-content reveal-left">
+            <p class="eyebrow">
+              <span class="eyebrow-line"></span
+              ><span
+                class="eyebrow-text"
+                data-en="Who We Are"
+                data-mm="ကျွန်ုပ်တို့သည်"
+                >Who We Are</span
+              >
+            </p>
+            <h2
+              class="section-title kinetic-text"
+              data-en="A studio made for the fearless."
+              data-mm="ရဲရင့်သူများအတွက် ဖန်တီးထားသော စတူဒီယို။"
+            >
+              A studio made for the <span class="accent-text">fearless.</span>
+            </h2>
+            <p
+              class="section-lead"
+              data-en="Limitless was founded with a simple but powerful idea: creativity should never be limited. We exist to help brands, businesses, and creators tell stories that stand out in a world full of noise."
+              data-mm="Limitless ကို ရိုးရှင်းသော်လည်း အားကောင်းသော စိတ်ကူးတစ်ခုဖြင့် တည်ထောင်ခဲ့သည် — ဖန်တီးမှုကို ဘယ်တော့မှ ကန့်သတ်မထားသင့်ပါ။ ဆူညံသံများပြည့်နှက်နေသော ကမ္ဘာတွင် ထူးခြားစွာ ပေါ်လွင်နိုင်မည့် ဇာတ်လမ်းများကို ဘရန်းများ၊ လုပ်ငန်းများနှင့် ဖန်တီးသူများ ပြောပြနိုင်ရန် ကျွန်ုပ်တို့ ရှိနေပါသည်။"
+            >
+              Limitless was founded with a simple but powerful idea: creativity
+              should never be limited. We exist to help brands, businesses, and
+              creators tell stories that stand out in a world full of noise.
+            </p>
+            <p
+              class="section-lead"
+              style="margin-top: 18px"
+              data-en="From cinematic production to strategic digital marketing, we combine imagination with intention — turning ideas into visuals, and visuals into impact."
+              data-mm="ရုပ်ရှင်ဆန်ဆန် ထုတ်လုပ်ရေးမှ ဗျူဟာမြောက် ဒစ်ဂျစ်တယ် မားကတ်တင်းအထိ စိတ်ကူးစိတ်သန်းကို ရည်ရွယ်ချက်နှင့် ပေါင်းစပ်ကာ စိတ်ကူးများကို ရုပ်ပုံများအဖြစ်၊ ရုပ်ပုံများကို သက်ရောက်မှုအဖြစ် ပြောင်းလဲပေးပါသည်။"
+            >
+              From cinematic production to strategic digital marketing, we
+              combine imagination with intention — turning ideas into visuals,
+              and visuals into impact.
+            </p>
+          </div>
+          <div class="about-pillars reveal-right">
+            <div class="pillar glass-card">
+              <h3 data-en="Our Vision" data-mm="ကျွန်ုပ်တို့၏ ရည်မှန်းချက်">
+                Our Vision
+              </h3>
+              <p
+                data-en="To be a trusted creative growth partner for businesses with no limits on ideas or ambition."
+                data-mm="စိတ်ကူး သို့မဟုတ် ရည်မှန်းချက်တွင် ကန့်သတ်ချက်မရှိသော လုပ်ငန်းများအတွက် ယုံကြည်စိတ်ချရသော ဖန်တီးမှု တိုးတက်မှု မိတ်ဖက်ဖြစ်ရန်။"
+              >
+                To be a trusted creative growth partner for businesses with no
+                limits on ideas or ambition.
+              </p>
+            </div>
+            <div class="pillar glass-card">
+              <h3 data-en="Our Mission" data-mm="ကျွန်ုပ်တို့၏ မစ်ရှင်">
+                Our Mission
+              </h3>
+              <p
+                data-en="To deliver high-quality production and  marketing that produce measurable results for our clients."
+                data-mm="ကျွန်ုပ်တို့၏ ဖောက်သည်များအတွက် တိုင်းတာနိုင်သော ရလဒ်များ ထွက်ပေးသည့် အရည်အသွေးမြင့် ထုတ်လုပ်ရေးနှင့် စျေးကွက်ရှာဖွေရေး ဝန်ဆောင်မှုများ ပေးအပ်ရန်။"
+              >
+                To deliver high-quality production and  marketing that produce
+                measurable results for our clients.
+              </p>
+            </div>
+            <div class="pillar glass-card">
+              <h3 data-en="Our Values" data-mm="ကျွန်ုပ်တို့၏ တန်ဖိုးများ">
+                Our Values
+              </h3>
+              <p
+                data-en="Bold creativity, honest collaboration, and relentless quality in everything we produce."
+                data-mm="ကျွန်ုပ်တို့ ဖန်တီးသမျှတိုင်းတွင် ရဲရင့်သော ဖန်တီးမှု၊ ရိုးသားသော ပူးပေါင်းဆောင်ရွက်မှုနှင့် မလျှော့သော အရည်အသွေး။"
+              >
+                Bold creativity, honest collaboration, and relentless quality in
+                everything we produce.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section-dark">
+        <div class="container">
+          <div class="section-heading center">
+            <p class="eyebrow eyebrow-center">
+              <span class="eyebrow-line"></span
+              ><span class="eyebrow-text" data-en="The Team" data-mm="အဖွဲ့"
+                >The Team</span
+              ><span class="eyebrow-line"></span>
+            </p>
+            <h2
+              class="section-title kinetic-text"
+              data-en="The minds behind the vision."
+              data-mm="ရည်မှန်းချက်နောက်က စိတ်များ။"
+            >
+              The minds behind <span class="accent-text">the vision.</span>
+            </h2>
+            <p
+              class="section-lead"
+              data-en="A passionate team driven by creativity, craft, and the courage to go beyond limits."
+              data-mm="ဖန်တီးမှု၊ လက်ရာနှင့် စည်းမျဉ်းများကို ကျော်လွန်ရဲသော သတ္တိတို့ဖြင့် မောင်းနှင်သော စိတ်အားထက်သန်သည့် အဖွဲ့။"
+            >
+              A passionate team driven by creativity, craft, and the courage to
+              go beyond limits.
+            </p>
+          </div>
+
+          <div class="team-grid">
+            <article class="team-card glass-card">
+              <div class="team-media">
+                <img class="team-photo team-photo-yyp" src="assets/y.jpg" alt="Mr. Ye Yint Paing Oo" loading="lazy" style="object-position: 50% 16%; transform: scale(1.08); transform-origin: 50% 18%;" />
+                <div class="team-overlay" aria-hidden="true"></div>
+              </div>
+              <div class="team-body">
+                <p
+                  class="team-role"
+                  data-en="Founder & CEO"
+                  data-mm="တည်ထောင်သူနှင့် CEO"
+                >
+                  Founder & CEO
+                </p>
+                <h3
+                  class="team-name"
+                  data-en="Mr. Ye Yint Paing Oo"
+                  data-mm="Mr. Ye Yint Paing Oo"
+                >
+                  Mr. Ye Yint Paing Oo
+                </h3>
+                <p
+                  class="team-bio"
+                  data-en="The visionary behind Limitless, leading the studio with a passion for bold ideas and boundary-breaking creativity. He drives the mission to turn imagination into meaningful impact."
+                  data-mm="ရဲရင့်သော စိတ်ကူးများနှင့် နယ်နိမိတ်ချိုးဖျက် ဖန်တီးမှုအပေါ် စိတ်အားထက်သန်မှုဖြင့် စတူဒီယိုကို ဦးဆောင်နေသော Limitless ၏ ရည်မှန်းချက်ရှိသူ။ စိတ်ကူးစိတ်သန်းကို အဓိပ္ပာယ်ရှိသော သက်ရောက်မှုအဖြစ် ပြောင်းလဲရန် မစ်ရှင်ကို ဦးဆောင်နေသူဖြစ်သည်။"
+                >
+                  The visionary behind Limitless, leading the studio with a
+                  passion for bold ideas and boundary-breaking creativity. He
+                  drives the mission to turn imagination into meaningful impact.
+                </p>
+                <blockquote class="team-quote">
+                  <span class="team-quote-mark" aria-hidden="true">“</span>
+                  <span
+                    class="team-quote-text"
+                    data-en="Behind every dream is a person who refuses to give up. Limitless is a reflection of my dreams, my struggles, my courage, and my belief that something extraordinary can be created from nothing"
+                    data-mm="အိပ်မက်တိုင်းရဲ့ နောက်မှာ အလျှော့မပေးတဲ့ လူတစ်ယောက်ရှိပါတယ်။ Limitless ဟာ ကျွန်တော့်ရဲ့ အိပ်မက်တွေ၊ ရုန်းကန်မှုတွေ၊ သတ္တိနဲ့ ဘာမှမရှိရာကနေ ထူးခြားတဲ့ အရာတစ်ခု ဖန်တီးနိုင်တယ်ဆိုတဲ့ ယုံကြည်မှုတွေရဲ့ ထင်ဟပ်ပါပဲ။"
+                  >
+                    Behind every dream is a person who refuses to give up.
+                    Limitless is a reflection of my dreams, my struggles, my
+                    courage, and my belief that something extraordinary can be
+                    created from nothing
+                  </span>
+                </blockquote>
+              </div>
+            </article>
+
+            <article class="team-card glass-card">
+              <div class="team-media">
+                <img class="team-photo" src="assets/h.jpg" alt="Mr. Hlaing Phyo Wai" loading="lazy" />
+                <div class="team-overlay" aria-hidden="true"></div>
+              </div>
+              <div class="team-body">
+                <p
+                  class="team-role"
+                  data-en="Co-founder & Head of Production"
+                  data-mm="ပူးတွဲတည်ထောင်သူနှင့် ထုတ်လုပ်ရေးဌာန ခေါင်းဆောင်"
+                >
+                  Co-founder & Head of Production
+                </p>
+                <h3
+                  class="team-name"
+                  data-en="Mr. Hlaing Phyo Wai"
+                  data-mm="Mr. Hlaing Phyo Wai"
+                >
+                  Mr. Hlaing Phyo Wai
+                </h3>
+                <p
+                  class="team-bio"
+                  data-en="The creative force behind Limitless production, bringing stories to life through cinematic craft and detail. He leads the production vision that transforms ideas into powerful visual experiences."
+                  data-mm="ရုပ်ရှင်ဆန်ဆန် လက်ရာနှင့် အသေးစိတ်ကျသော အကွက်များဖြင့် ဇာတ်လမ်းများကို အသက်သွင်းပေးနေသော Limitless ထုတ်လုပ်ရေး၏ ဖန်တီးမှု စွမ်းအား။ စိတ်ကူးများကို အားကောင်းသော ရုပ်ပုံအတွေ့အကြုံများအဖြစ် ပြောင်းလဲပေးသည့် ထုတ်လုပ်ရေး ရည်မှန်းချက်ကို ဦးဆောင်နေသူဖြစ်သည်။"
+                >
+                  The creative force behind Limitless production, bringing
+                  stories to life through cinematic craft and detail. He leads
+                  the production vision that transforms ideas into powerful
+                  visual experiences.
+                </p>
+                <blockquote class="team-quote">
+                  <span class="team-quote-mark" aria-hidden="true">“</span>
+                  <span
+                    class="team-quote-text"
+                    data-en="Every frame is a chance to turn a simple idea into something people feel. I believe great production is where imagination meets discipline, and I’m proud to build that here at Limitless."
+                    data-mm="ဖရိမ်တိုင်းဟာ ရိုးရှင်းတဲ့ စိတ်ကူးကို လူတွေ ခံစားရတဲ့ အရာတစ်ခုအဖြစ် ပြောင်းလဲနိုင်တဲ့ အခွင့်အရေးပါပဲ။ စိတ်ကူးနဲ့ စည်းမျဉ်းတို့ တွေ့ဆုံရာက ကောင်းမွန်တဲ့ ထုတ်လုပ်ရေး ဖြစ်ပေါ်လာတယ်လို့ ကျွန်တော် ယုံကြည်ပါတယ်။ Limitless မှာ အဲဒါကို တည်ဆောက်နေတာ ဂုဏ်ယူပါတယ်။"
+                  >
+                    Every frame is a chance to turn a simple idea into something
+                    people feel. I believe great production is where imagination
+                    meets discipline, and I’m proud to build that here at Limitless.
+                  </span>
+                </blockquote>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section cta-section">
+        <div class="cta-bg" aria-hidden="true">
+          <div class="hero-glow hero-glow-left"></div>
+          <div class="hero-glow hero-glow-right"></div>
+        </div>
+        <div class="container cta-inner">
+          <p class="eyebrow eyebrow-center">
+            <span class="eyebrow-line"></span
+            ><span
+              class="eyebrow-text"
+              data-en="Work With Us"
+              data-mm="ကျွန်ုပ်တို့နှင့် လုပ်ဆောင်ရန်"
+              >Work With Us</span
+            ><span class="eyebrow-line"></span>
+          </p>
+          <h2
+            class="section-title kinetic-text"
+            data-en="Let's build something limitless."
+            data-mm="အကန့်အသတ်မဲ့ တစ်ခုခုကို တည်ဆောက်ကြရအောင်။"
+          >
+            Let's build something <span class="accent-text">limitless.</span>
+          </h2>
+          <p
+            class="section-lead"
+            data-en="Have an idea? We have the team to bring it to life."
+            data-mm="စိတ်ကူးရှိပါသလား။ ၎င်းကို အသက်သွင်းပေးမည့် အဖွဲ့ ကျွန်ုပ်တို့မှာ ရှိပါတယ်။"
+          >
+            Have an idea? We have the team to bring it to life.
+          </p>
+          <div class="cta-actions">
+            <a class="btn btn-primary magnetic" href="contact.html">
+              <span class="btn-text" data-en="Contact Us" data-mm="ဆက်သွယ်ရန်"
+                >Contact Us</span
+              >
+              <span class="btn-icon" aria-hidden="true">&#8599;</span>
+            </a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container">
+        <div class="footer-top">
+          <div class="footer-brand-col">
+            <a class="brand footer-brand" href="index.html">
+              <img
+                src="assets/logo.jpg"
+                alt="Limitless logo"
+                class="brand-logo"
+              />
+              <span class="brand-name">LIMITLESS</span>
+            </a>
+            <p
+              class="footer-tagline"
+              data-en="Ideas have no Boundaries."
+              data-mm="စိတ်ကူးများမှာ နယ်နိမိတ်မရှိပါ။"
+            >
+              Ideas have no Boundaries.
+            </p>
+            <p
+              class="footer-sub"
+              data-en="Creative production & digital marketing studio."
+              data-mm="ဖန်တီးမှု ထုတ်လုပ်ရေးနှင့် ဒစ်ဂျစ်တယ် မားကတ်တင်း စတူဒီယို။"
+            >
+              Creative production & digital marketing studio.
+            </p>
+          </div>
+          <div class="footer-nav-col">
+            <h4 class="footer-heading" data-en="Navigation" data-mm="လမ်းညွှန်">
+              Navigation
+            </h4>
+            <ul class="footer-links">
+              <li>
+                <a href="index.html" data-en="Home" data-mm="ပင်မ">Home</a>
+              </li>
+              <li>
+                <a href="about.html" data-en="About" data-mm="အကြောင်း"
+                  >About</a
+                >
+              </li>
+              <li>
+                <a
+                  href="services.html"
+                  data-en="Services"
+                  data-mm="ဝန်ဆောင်မှုများ"
+                  >Services</a
+                >
+              </li>
+              <li>
+                <a
+                  href="portfolio.html"
+                  data-en="Portfolio"
+                  data-mm="လုပ်ဆောင်ချက်များ"
+                  >Portfolio</a
+                >
+              </li>
+              <li>
+                <a
+                  href="process.html"
+                  data-en="Our Process"
+                  data-mm="လုပ်ငန်းစဉ်"
+                  >Our Process</a
+                >
+              </li>
+              <li>
+                <a href="contact.html" data-en="Contact" data-mm="ဆက်သွယ်ရန်"
+                  >Contact</a
+                >
+              </li>
+            </ul>
+          </div>
+          <div class="footer-contact-col">
+            <h4 class="footer-heading" data-en="Connect" data-mm="ဆက်သွယ်ပါ">
+              Connect
+            </h4>
+            <ul class="footer-contact-list">
+              <li>
+                <span
+                  class="footer-contact-label"
+                  data-en="Gmail"
+                  data-mm="ဂျီမေးလ်"
+                  >Gmail</span
+                ><a
+                  href="mailto:limitlessstudio26@gmail.com"
+                  class="footer-contact-value"
+                  >limitlessstudio26@gmail.com</a
+                >
+              </li>
+              <li>
+                <span
+                  class="footer-contact-label"
+                  data-en="Phone"
+                  data-mm="ဖုန်း"
+                  >Phone</span
+                ><a href="tel:+959662323670" class="footer-contact-value"
+                  >+95 9662323670</a
+                >
+              </li>
+            </ul>
+            <div class="footer-socials">
+              <a
+                class="social-icon"
+                href="https://www.facebook.com/"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="Facebook"
+                ><svg
+                  viewBox="0 0 24 24"
+                  fill="currentColor"
+                  aria-hidden="true"
+                >
+                  <path
+                    d="M22 12.06C22 6.5 17.52 2 12 2S2 6.5 2 12.06c0 5.02 3.66 9.18 8.44 9.94v-7.03H7.9v-2.91h2.54V9.85c0-2.52 1.49-3.92 3.78-3.92 1.1 0 2.24.2 2.24.2v2.47H15.2c-1.24 0-1.63.78-1.63 1.58v1.88h2.78l-.44 2.91h-2.34V20A10 10 0 0 0 22 12.06z"
+                  /></svg
+              ></a>
+              <a
+                class="social-icon"
+                href="https://www.tiktok.com/"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="TikTok"
+                ><svg
+                  viewBox="0 0 24 24"
+                  fill="currentColor"
+                  aria-hidden="true"
+                >
+                  <path
+                    d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-2.88 2.5 2.89 2.89 0 0 1-2.89-2.89 2.89 2.89 0 0 1 2.89-2.89c.3 0 .59.04.88.1V9.01a6.33 6.33 0 0 0-.88-.06 6.34 6.34 0 0 0-6.34 6.34 6.34 6.34 0 0 0 6.34 6.34 6.34 6.34 0 0 0 6.34-6.34V8.69a8.18 8.18 0 0 0 4.78 1.52V6.75a4.85 4.85 0 0 1-1.02-.06z"
+                  /></svg
+              ></a>
+              <a
+                class="social-icon"
+                href="mailto:limitlessstudio26@gmail.com"
+                aria-label="Gmail"
+                ><svg
+                  viewBox="0 0 24 24"
+                  fill="currentColor"
+                  aria-hidden="true"
+                >
+                  <path
+                    d="M20 4H4a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V6a2 2 0 0 0-2-2zm0 4-8 5-8-5V6l8 5 8-5v2z"
+                  /></svg
+              ></a>
+              <a class="social-icon" href="tel:+959662323670" aria-label="Phone"
+                ><svg
+                  viewBox="0 0 24 24"
+                  fill="currentColor"
+                  aria-hidden="true"
+                >
+                  <path
+                    d="M6.62 10.79a15.05 15.05 0 0 0 6.59 6.59l2.2-2.2a1 1 0 0 1 1.01-.24c1.12.37 2.33.57 3.58.57a1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.46.57 3.58a1 1 0 0 1-.25 1.01l-2.2 2.2z"
+                  /></svg
+              ></a>
+            </div>
+          </div>
+        </div>
+        <div class="footer-bottom">
+          <p
+            class="footer-copy"
+            data-en="&copy; 2026 Limitless. All rights reserved."
+            data-mm="&copy; 2026 Limitless. မူပိုင်ခွင့်များ ရရှိထားပါသည်။"
+          >
+            &copy; 2026 Limitless. All rights reserved.
+          </p>
+          <p
+            class="footer-copy footer-copy-right"
+            data-en="Ideas have no Boundaries."
+            data-mm="စိတ်ကူးများမှာ နယ်နိမိတ်မရှိပါ။"
+          >
+            Ideas have no Boundaries.
+          </p>
+        </div>
+      </div>
+    </footer>
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
+    <script src="js/main.js"></script>
+  </body>
+</html>

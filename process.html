@@ -1,0 +1,585 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Limitless process - From idea to impact. Discover, Create, Produce, Deliver."
+    />
+    <title>LIMITLESS</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;500;700;900&family=Sora:wght@300;400;500;600;700&family=Noto+Sans+Myanmar:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="icon" href="assets/logo.jpg" type="image/jpeg" />
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body class="page-process">
+    <svg
+      class="fx-filters"
+      aria-hidden="true"
+      focusable="false"
+      width="0"
+      height="0"
+    >
+      <defs>
+        <filter
+          id="liquidFilter"
+          x="-20%"
+          y="-20%"
+          width="140%"
+          height="140%"
+          filterUnits="objectBoundingBox"
+        >
+          <feTurbulence
+            id="liquid-turbulence"
+            type="fractalNoise"
+            baseFrequency="0.015 0.02"
+            numOctaves="2"
+            seed="2"
+            result="noise"
+          />
+          <feDisplacementMap
+            id="liquid-displacement"
+            in="SourceGraphic"
+            in2="noise"
+            scale="0"
+            xChannelSelector="R"
+            yChannelSelector="G"
+          />
+        </filter>
+      </defs>
+    </svg>
+    <div class="scroll-progress" aria-hidden="true">
+      <span class="scroll-progress-bar"></span>
+    </div>
+    <div class="cursor-glow" aria-hidden="true"></div>
+
+    <header class="site-header" id="site-header">
+      <a class="brand" href="index.html" aria-label="Limitless home">
+        <img src="assets/logo.jpg" alt="Limitless logo" class="brand-logo" />
+        <span class="brand-name">LIMITLESS</span>
+      </a>
+      <button
+        class="menu-toggle"
+        id="menu-toggle"
+        aria-label="Open menu"
+        aria-expanded="false"
+        aria-controls="main-nav"
+      >
+        <span></span><span></span>
+      </button>
+      <nav class="main-nav" id="main-nav" aria-label="Primary navigation">
+        <div class="nav-spotlight" id="nav-spotlight" aria-hidden="true"></div>
+        <ul class="nav-list">
+          <li class="nav-item">
+            <a
+              class="nav-link"
+              href="index.html"
+              data-page="home"
+              data-en="Home"
+              data-mm="ပင်မ"
+              >Home</a
+            >
+          </li>
+          <li class="nav-item">
+            <a
+              class="nav-link"
+              href="about.html"
+              data-page="about"
+              data-en="About"
+              data-mm="အကြောင်း"
+              >About</a
+            >
+          </li>
+          <li class="nav-item">
+            <a
+              class="nav-link"
+              href="services.html"
+              data-page="services"
+              data-en="Services"
+              data-mm="ဝန်ဆောင်မှုများ"
+              >Services</a
+            >
+          </li>
+          <li class="nav-item">
+            <a
+              class="nav-link"
+              href="portfolio.html"
+              data-page="portfolio"
+              data-en="Portfolio"
+              data-mm="လုပ်ဆောင်ချက်များ"
+              >Portfolio</a
+            >
+          </li>
+          <li class="nav-item">
+            <a
+              class="nav-link active"
+              href="process.html"
+              data-page="process"
+              data-en="Our Process"
+              data-mm="လုပ်ငန်းစဉ်"
+              >Our Process</a
+            >
+          </li>
+          <li class="nav-item">
+            <a
+              class="nav-link"
+              href="contact.html"
+              data-page="contact"
+              data-en="Contact"
+              data-mm="ဆက်သွယ်ရန်"
+              >Contact</a
+            >
+          </li>
+        </ul>
+        <div class="nav-cta-wrap">
+          <a class="btn btn-primary nav-cta magnetic" href="contact.html">
+            <span class="btn-text" data-en="Let's Talk" data-mm="ဆွေးနွေးကြမယ်"
+              >Let's Talk</span
+            >
+            <span class="btn-icon" aria-hidden="true">&#8599;</span>
+          </a>
+        </div>
+      </nav>
+      <div class="header-actions">
+        <button
+          class="lang-toggle"
+          id="lang-toggle"
+          aria-label="Switch language"
+          aria-pressed="false"
+        >
+          <span class="lang-option active" data-lang="en">EN</span>
+          <span class="lang-divider">/</span>
+          <span class="lang-option" data-lang="mm">MM</span>
+        </button>
+      </div>
+    </header>
+
+    <main>
+      <section class="page-hero">
+        <div class="page-hero-bg hero-bg liquid-target" aria-hidden="true">
+          <div class="hero-grid"></div>
+          <div class="hero-glow hero-glow-left" data-parallax="-30"></div>
+          <div class="hero-glow hero-glow-right" data-parallax="25"></div>
+        </div>
+        <div class="container page-hero-inner">
+          <p class="breadcrumb">
+            <a href="index.html" data-en="Home" data-mm="ပင်မ">Home</a>
+            <span>/</span>
+            <span data-en="Our Process" data-mm="လုပ်ငန်းစဉ်">Our Process</span>
+          </p>
+          <p class="eyebrow">
+            <span class="eyebrow-line"></span
+            ><span
+              class="eyebrow-text"
+              data-en="How We Work"
+              data-mm="ကျွန်ုပ်တို့ မည်သို့လုပ်ဆောင်သည်"
+              >How We Work</span
+            >
+          </p>
+          <h1
+            class="hero-title kinetic-text"
+            data-en="From idea to impact."
+            data-mm="စိတ်ကူးမှ သက်ရောက်မှုအထိ။"
+          >
+            From idea to <span class="accent-text">impact.</span>
+          </h1>
+          <p
+            class="hero-subtitle"
+            data-en="A clear creative process built to turn bold ideas into meaningful results."
+            data-mm="ရဲရင့်သော စိတ်ကူးများကို အဓိပ္ပာယ်ရှိသော ရလဒ်များအဖြစ် ပြောင်းလဲရန် တည်ဆောက်ထားသော ရှင်းလင်းသည့် ဖန်တီးမှု လုပ်ငန်းစဉ်။"
+          >
+            A clear creative process built to turn bold ideas into meaningful
+            results.
+          </p>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="container">
+          <div class="section-heading">
+            <p class="eyebrow">
+              <span class="eyebrow-line"></span
+              ><span
+                class="eyebrow-text"
+                data-en="Our Workflow"
+                data-mm="ကျွန်ုပ်တို့၏ လုပ်ငန်းစဉ်"
+                >Our Workflow</span
+              >
+            </p>
+            <h2
+              class="section-title kinetic-text"
+              data-en="A process built for clarity."
+              data-mm="ရှင်းလင်းမှုအတွက် တည်ဆောက်ထားသော လုပ်ငန်းစဉ်။"
+            >
+              A process built for <span class="accent-text">clarity.</span>
+            </h2>
+            <p
+              class="section-lead"
+              data-en="Every great result starts with a strong process. Here's how we bring your vision to life."
+              data-mm="ကြီးမားသော ရလဒ်တိုင်းသည် ခိုင်မာသော လုပ်ငန်းစဉ်တစ်ခုမှ စတင်ပါသည်။ သင့်ရည်မှန်းချက်ကို ကျွန်ုပ်တို့ မည်သို့ အသက်သွင်းသည်ကို ကြည့်ပါ။"
+            >
+              Every great result starts with a strong process. Here's how we
+              bring your vision to life.
+            </p>
+          </div>
+
+          <div class="process-timeline">
+            <article class="timeline-item">
+              <div class="timeline-marker">
+                <span class="timeline-num">01</span>
+              </div>
+              <div class="timeline-content glass-card">
+                <h3
+                  class="process-title"
+                  data-en="Discover"
+                  data-mm="ရှာဖွေခြင်း"
+                >
+                  Discover
+                </h3>
+                <p
+                  class="process-desc"
+                  data-en="We start by understanding your goals, audience, and vision. Through conversation and research, we uncover the insight that will shape the direction of the project."
+                  data-mm="သင့်ပန်းတိုင်များ၊ ပရိသတ်နှင့် ရည်မှန်းချက်ကို နားလည်ခြင်းဖြင့် ကျွန်ုပ်တို့ စတင်ပါသည်။ ဆွေးနွေးမှုနှင့် သုတေသနမှတစ်ဆင့် ပရောဂျက်၏ ဦးတည်ချက်ကို ပုံဖော်ပေးမည့် ထိုးထွင်းသိမြင်မှုကို ရှာဖွေပါသည်။"
+                >
+                  We start by understanding your goals, audience, and vision.
+                  Through conversation and research, we uncover the insight that
+                  will shape the direction of the project.
+                </p>
+                <div class="timeline-detail">
+                  <span data-en="Research" data-mm="သုတေသန">Research</span>
+                  <span data-en="Strategy" data-mm="ဗျူဟာ">Strategy</span>
+                  <span
+                    data-en="Vision Mapping"
+                    data-mm="ရည်မှန်းချက် ပုံဖော်ခြင်း"
+                    >Vision Mapping</span
+                  >
+                </div>
+              </div>
+            </article>
+
+            <article class="timeline-item">
+              <div class="timeline-marker">
+                <span class="timeline-num">02</span>
+              </div>
+              <div class="timeline-content glass-card">
+                <h3
+                  class="process-title"
+                  data-en="Create"
+                  data-mm="ဖန်တီးခြင်း"
+                >
+                  Create
+                </h3>
+                <p
+                  class="process-desc"
+                  data-en="We turn insight into ideas. This is where concepts, storytelling, and creative direction come together to build something bold and original."
+                  data-mm="ထိုးထွင်းသိမြင်မှုကို စိတ်ကူးများအဖြစ် ပြောင်းလဲပါသည်။ ဤအဆင့်တွင် အယူအဆများ၊ ဇာတ်လမ်းပြောခြင်းနှင့် ဖန်တီးမှု ဦးဆောင်မှုတို့ ပေါင်းစပ်ကာ ရဲရင့်ပြီး မူရင်းဖြစ်သော အရာတစ်ခုကို တည်ဆောက်ပါသည်။"
+                >
+                  We turn insight into ideas. This is where concepts,
+                  storytelling, and creative direction come together to build
+                  something bold and original.
+                </p>
+                <div class="timeline-detail">
+                  <span data-en="Concept" data-mm="အယူအဆ">Concept</span>
+                  <span data-en="Storytelling" data-mm="ဇာတ်လမ်းပြောခြင်း"
+                    >Storytelling</span
+                  >
+                  <span
+                    data-en="Creative Direction"
+                    data-mm="ဖန်တီးမှု ဦးဆောင်မှု"
+                    >Creative Direction</span
+                  >
+                </div>
+              </div>
+            </article>
+
+            <article class="timeline-item">
+              <div class="timeline-marker">
+                <span class="timeline-num">03</span>
+              </div>
+              <div class="timeline-content glass-card">
+                <h3
+                  class="process-title"
+                  data-en="Produce"
+                  data-mm="ထုတ်လုပ်ခြင်း"
+                >
+                  Produce
+                </h3>
+                <p
+                  class="process-desc"
+                  data-en="We bring the concept to life with precision and craft. From production to digital execution, every detail is built to deliver quality and impact."
+                  data-mm="အယူအဆကို တိကျမှုနှင့် လက်ရာဖြင့် အသက်သွင်းပါသည်။ ထုတ်လုပ်ရေးမှ ဒစ်ဂျစ်တယ် အကောင်အထည်ဖော်မှုအထိ အသေးစိတ်တိုင်းကို အရည်အသွေးနှင့် သက်ရောက်မှု ပေးစေရန် တည်ဆောက်ပါသည်။"
+                >
+                  We bring the concept to life with precision and craft. From
+                  production to digital execution, every detail is built to
+                  deliver quality and impact.
+                </p>
+                <div class="timeline-detail">
+                  <span data-en="Production" data-mm="ထုတ်လုပ်ရေး"
+                    >Production</span
+                  >
+                  <span data-en="Design" data-mm="ဒီဇိုင်း">Design</span>
+                  <span data-en="Execution" data-mm="အကောင်အထည်ဖော်မှု"
+                    >Execution</span
+                  >
+                </div>
+              </div>
+            </article>
+
+            <article class="timeline-item">
+              <div class="timeline-marker">
+                <span class="timeline-num">04</span>
+              </div>
+              <div class="timeline-content glass-card">
+                <h3
+                  class="process-title"
+                  data-en="Deliver"
+                  data-mm="ပေးအပ်ခြင်း"
+                >
+                  Deliver
+                </h3>
+                <p
+                  class="process-desc"
+                  data-en="We refine, launch, and deliver work that is ready to perform. The result is a creative output that looks powerful and creates real-world impact."
+                  data-mm="စွမ်းဆောင်ရည်ပြည့်ဝရန် အသင့်ဖြစ်သော လက်ရာများကို ပြုပြင်၊ မိတ်ဆက်ပြီး ပေးအပ်ပါသည်။ ရလဒ်သည် အားကောင်းသော အသွင်အပြင်နှင့် လက်တွေ့ကမ္ဘာ သက်ရောက်မှုကို ဖန်တီးပေးသော ဖန်တီးမှုရလဒ် ဖြစ်ပါသည်။"
+                >
+                  We refine, launch, and deliver work that is ready to perform.
+                  The result is a creative output that looks powerful and
+                  creates real-world impact.
+                </p>
+                <div class="timeline-detail">
+                  <span data-en="Refine" data-mm="ပြုပြင်ခြင်း">Refine</span>
+                  <span data-en="Launch" data-mm="မိတ်ဆက်ခြင်း">Launch</span>
+                  <span data-en="Impact" data-mm="သက်ရောက်မှု">Impact</span>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section cta-section">
+        <div class="cta-bg" aria-hidden="true">
+          <div class="hero-glow hero-glow-left"></div>
+          <div class="hero-glow hero-glow-right"></div>
+        </div>
+        <div class="container cta-inner">
+          <p class="eyebrow eyebrow-center">
+            <span class="eyebrow-line"></span
+            ><span
+              class="eyebrow-text"
+              data-en="Ready When You Are"
+              data-mm="သင်အဆင်သင့်ဖြစ်လျှင်"
+              >Ready When You Are</span
+            ><span class="eyebrow-line"></span>
+          </p>
+          <h2
+            class="section-title kinetic-text"
+            data-en="Let's start your next big idea."
+            data-mm="သင့်နောက်ထပ် ကြီးမားသော စိတ်ကူးကို စတင်ကြရအောင်။"
+          >
+            Let's start your next <span class="accent-text">big idea.</span>
+          </h2>
+          <p
+            class="section-lead"
+            data-en="From first spark to final impact, we'll be with you every step of the way."
+            data-mm="ပထမဆုံး အစိတ်အပိုင်းမှ နောက်ဆုံး သက်ရောက်မှုအထိ အဆင့်တိုင်းတွင် ကျွန်ုပ်တို့ သင်နှင့်အတူ ရှိနေပါမည်။"
+          >
+            From first spark to final impact, we'll be with you every step of
+            the way.
+          </p>
+          <div class="cta-actions">
+            <a class="btn btn-primary magnetic" href="contact.html">
+              <span class="btn-text" data-en="Contact Us" data-mm="ဆက်သွယ်ရန်"
+                >Contact Us</span
+              >
+              <span class="btn-icon" aria-hidden="true">&#8599;</span>
+            </a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container">
+        <div class="footer-top">
+          <div class="footer-brand-col">
+            <a class="brand footer-brand" href="index.html">
+              <img
+                src="assets/logo.jpg"
+                alt="Limitless logo"
+                class="brand-logo"
+              />
+              <span class="brand-name">LIMITLESS</span>
+            </a>
+            <p
+              class="footer-tagline"
+              data-en="Ideas have no Boundaries."
+              data-mm="စိတ်ကူးများမှာ နယ်နိမိတ်မရှိပါ။"
+            >
+              Ideas have no Boundaries.
+            </p>
+            <p
+              class="footer-sub"
+              data-en="Creative production & digital marketing studio."
+              data-mm="ဖန်တီးမှု ထုတ်လုပ်ရေးနှင့် ဒစ်ဂျစ်တယ် မားကတ်တင်း စတူဒီယို။"
+            >
+              Creative production & digital marketing studio.
+            </p>
+          </div>
+          <div class="footer-nav-col">
+            <h4 class="footer-heading" data-en="Navigation" data-mm="လမ်းညွှန်">
+              Navigation
+            </h4>
+            <ul class="footer-links">
+              <li>
+                <a href="index.html" data-en="Home" data-mm="ပင်မ">Home</a>
+              </li>
+              <li>
+                <a href="about.html" data-en="About" data-mm="အကြောင်း"
+                  >About</a
+                >
+              </li>
+              <li>
+                <a
+                  href="services.html"
+                  data-en="Services"
+                  data-mm="ဝန်ဆောင်မှုများ"
+                  >Services</a
+                >
+              </li>
+              <li>
+                <a
+                  href="portfolio.html"
+                  data-en="Portfolio"
+                  data-mm="လုပ်ဆောင်ချက်များ"
+                  >Portfolio</a
+                >
+              </li>
+              <li>
+                <a
+                  href="process.html"
+                  data-en="Our Process"
+                  data-mm="လုပ်ငန်းစဉ်"
+                  >Our Process</a
+                >
+              </li>
+              <li>
+                <a href="contact.html" data-en="Contact" data-mm="ဆက်သွယ်ရန်"
+                  >Contact</a
+                >
+              </li>
+            </ul>
+          </div>
+          <div class="footer-contact-col">
+            <h4 class="footer-heading" data-en="Connect" data-mm="ဆက်သွယ်ပါ">
+              Connect
+            </h4>
+            <ul class="footer-contact-list">
+              <li>
+                <span
+                  class="footer-contact-label"
+                  data-en="Gmail"
+                  data-mm="ဂျီမေးလ်"
+                  >Gmail</span
+                ><a
+                  href="mailto:limitlessstudio26@gmail.com"
+                  class="footer-contact-value"
+                  >limitlessstudio26@gmail.com</a
+                >
+              </li>
+              <li>
+                <span
+                  class="footer-contact-label"
+                  data-en="Phone"
+                  data-mm="ဖုန်း"
+                  >Phone</span
+                ><a href="tel:+959662323670" class="footer-contact-value"
+                  >+95 9662323670</a
+                >
+              </li>
+            </ul>
+            <div class="footer-socials">
+              <a
+                class="social-icon"
+                href="https://www.facebook.com/"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="Facebook"
+                ><svg
+                  viewBox="0 0 24 24"
+                  fill="currentColor"
+                  aria-hidden="true"
+                >
+                  <path
+                    d="M22 12.06C22 6.5 17.52 2 12 2S2 6.5 2 12.06c0 5.02 3.66 9.18 8.44 9.94v-7.03H7.9v-2.91h2.54V9.85c0-2.52 1.49-3.92 3.78-3.92 1.1 0 2.24.2 2.24.2v2.47H15.2c-1.24 0-1.63.78-1.63 1.58v1.88h2.78l-.44 2.91h-2.34V20A10 10 0 0 0 22 12.06z"
+                  /></svg
+              ></a>
+              <a
+                class="social-icon"
+                href="https://www.tiktok.com/"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="TikTok"
+                ><svg
+                  viewBox="0 0 24 24"
+                  fill="currentColor"
+                  aria-hidden="true"
+                >
+                  <path
+                    d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-2.88 2.5 2.89 2.89 0 0 1-2.89-2.89 2.89 2.89 0 0 1 2.89-2.89c.3 0 .59.04.88.1V9.01a6.33 6.33 0 0 0-.88-.06 6.34 6.34 0 0 0-6.34 6.34 6.34 6.34 0 0 0 6.34 6.34 6.34 6.34 0 0 0 6.34-6.34V8.69a8.18 8.18 0 0 0 4.78 1.52V6.75a4.85 4.85 0 0 1-1.02-.06z"
+                  /></svg
+              ></a>
+              <a
+                class="social-icon"
+                href="mailto:limitlessstudio26@gmail.com"
+                aria-label="Gmail"
+                ><svg
+                  viewBox="0 0 24 24"
+                  fill="currentColor"
+                  aria-hidden="true"
+                >
+                  <path
+                    d="M20 4H4a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V6a2 2 0 0 0-2-2zm0 4-8 5-8-5V6l8 5 8-5v2z"
+                  /></svg
+              ></a>
+              <a class="social-icon" href="tel:+959662323670" aria-label="Phone"
+                ><svg
+                  viewBox="0 0 24 24"
+                  fill="currentColor"
+                  aria-hidden="true"
+                >
+                  <path
+                    d="M6.62 10.79a15.05 15.05 0 0 0 6.59 6.59l2.2-2.2a1 1 0 0 1 1.01-.24c1.12.37 2.33.57 3.58.57a1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.46.57 3.58a1 1 0 0 1-.25 1.01l-2.2 2.2z"
+                  /></svg
+              ></a>
+            </div>
+          </div>
+        </div>
+        <div class="footer-bottom">
+          <p
+            class="footer-copy"
+            data-en="&copy; 2026 Limitless. All rights reserved."
+            data-mm="&copy; 2026 Limitless. မူပိုင်ခွင့်များ ရရှိထားပါသည်။"
+          >
+            &copy; 2026 Limitless. All rights reserved.
+          </p>
+          <p
+            class="footer-copy footer-copy-right"
+            data-en="Ideas have no Boundaries."
+            data-mm="စိတ်ကူးများမှာ နယ်နိမိတ်မရှိပါ။"
+          >
+            Ideas have no Boundaries.
+          </p>
+        </div>
+      </div>
+    </footer>
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
+    <script src="js/main.js"></script>
+  </body>
+</html>
